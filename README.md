@@ -60,6 +60,27 @@ I established **An0myl0u5 Research and Development Ltd**, with [**An0myl0u5 Rese
   <img src="https://img.shields.io/badge/EVM_Compatible-3C3C3D?style=flat-square&logo=ethereum&logoColor=white" />
   <img src="https://img.shields.io/badge/IPFS-65C2CB?style=flat-square&logo=ipfs&logoColor=white" />
 </p>
+---
+
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=An0myl0u5-Lite&show_icons=true&theme=github_dark&bg_color=0d1117&border_color=161b22&icon_color=39d353&title_color=39d353&count_private=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=An0myl0u5-Lite&layout=compact&theme=github_dark&bg_color=0d1117&border_color=161b22&title_color=39d353&langs_count=8" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=An0myl0u5-Lite&theme=github-dark-blue&background=0d1117&border=161b22&ring=39d353&fire=39d353" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=An0myl0u5-Lite&theme=darkhub&no-bg=true&no-frame=true&column=7" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=An0myl0u5-Lite&bg_color=0d1117&line=39d353&point=c9d1d9&area=true&area_color=238636&hide_border=true" />
+</p>
 
 ---
 
@@ -135,25 +156,6 @@ I established **An0myl0u5 Research and Development Ltd**, with [**An0myl0u5 Rese
 </p>
 
 ---
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=An0myl0u5-Lite&show_icons=true&theme=github_dark&bg_color=0d1117&border_color=161b22&icon_color=39d353&title_color=39d353&count_private=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=An0myl0u5-Lite&layout=compact&theme=github_dark&bg_color=0d1117&border_color=161b22&title_color=39d353&langs_count=8" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=An0myl0u5-Lite&theme=github-dark-blue&background=0d1117&border=161b22&ring=39d353&fire=39d353" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=An0myl0u5-Lite&theme=darkhub&no-bg=true&no-frame=true&column=7" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=An0myl0u5-Lite&bg_color=0d1117&line=39d353&point=c9d1d9&area=true&area_color=238636&hide_border=true" />
-</p>
 
 ---
 
