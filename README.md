@@ -116,17 +116,7 @@ I established **An0myl0u5 Research and Development Ltd**, with [**An0myl0u5 Rese
   </tr>
   <tr>
     <td width="100%">
-      <h3>🛡️ Foundational security research — Places Nobody Thought to Look</h3>
-      <p>A research programme examining overlooked risks in the code, dependencies, protocols and trust channels beneath everyday software. It traces recurring failure patterns and their wider consequences, including where connected devices and firmware turn digital weaknesses into physical risks.</p>
-      <p>The work connects investigation with audit priorities, practical mitigation, coordinated disclosure and the maintainer support needed to make security improvements last.</p>
-    </td>
-  </tr>
-  <tr>
-    <th align="left">Access, livelihoods and local knowledge</th>
-  </tr>
-  <tr>
-    <td width="100%">
-      <h3>🦷 NHS Dental Booking System</h3>
+      <h3><h3>🦷 NHS Dental Booking System</h3>
       <p>A dental access and booking system whose waiting-list and geographic matching logic considers clinical urgency, accessibility needs and patients’ personal constraints, including travel limits.</p>
     </td>
   </tr>
