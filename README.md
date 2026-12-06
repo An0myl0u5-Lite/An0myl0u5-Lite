@@ -80,7 +80,7 @@ I established **An0myl0u5 Research and Development Ltd**, with [**An0myl0u5 Rese
   <tr>
     <td width="100%">
       <h3>⚖️ Trust, licensing and governance — including sAIfe</h3>
-      <p>A governance framework connecting trust stewardship, end-user agreements and contributor licensing with <strong>sAIfe — AI For Everyone</strong>. <strong>OSCC — Open Source Closed Contribution</strong> pairs publicly auditable source with vetted contribution to core infrastructure. <strong>CSCC — Closed Source Certified Contribution</strong> provides controlled access to security-sensitive source for certified inspection and contribution.</p>
+      <p>A governance framework connecting trust stewardship, end-user agreements and contributor licensing with <strong>sAIfe — Safe AI For Everybody</strong>. <strong>OSCC — Open Source Closed Contribution</strong> pairs publicly auditable source with vetted contribution to core infrastructure. <strong>CSOC/CSCC — Closed Source Open (Certified) Contribution </strong> provides controlled access to security-sensitive source for certified inspection and contribution.</p>
       <p>Together with sAIfe’s emphasis on human agency, consent, transparency and independent accountability, this work addresses how shared infrastructure is governed, contributed to and used.</p>
     </td>
   </tr>
