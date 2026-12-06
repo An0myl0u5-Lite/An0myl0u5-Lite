@@ -200,7 +200,7 @@ Security is not just about whether a hacker can access your files or steal your 
 - I care about governance as a public good, with privacy, verifiable participation and accountability built in.
 
 ## Company information
-
+**An0myl0u5 Research and Development Ltd**<br>
 **Company and frontend enquiries:** [research@an0myl0u5.org](mailto:research@an0myl0u5.org)
 
 **An0myl0u5 Research and Development Ltd**<br>
