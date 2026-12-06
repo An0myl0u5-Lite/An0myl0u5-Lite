@@ -176,7 +176,21 @@ I established **An0myl0u5 Research and Development Ltd**, with [**An0myl0u5 Rese
 
 ### 🛡️ Defensive Threat Intel
 
-I also write [OSINT and OpSec research notes](https://github.com/An0myl0u5-Lite/OSINT-OpSec) on supply-chain bait and practical detection for students and analysts.
+I am writing about the real world affects of data leaks and IOT, in particular i have been calling the 2027 'Qday' or cracking of  widely relied upon cryptographic algorithms- somehow so many researchers and analysts missed the obvious AI and GPU or compute evolution and all of the maths problems being solved so quickly - what happens when all those SNDL archives become weak, the intrusions get worse and the AI continues to speed the red team process up whilst the blue team seems to not be bothered to bug hunt and patch, because the rewards are none existent or not worth the time and effort?. How does all of this pandemonium affect the average person who may be locked out of their lifes memories or distant contacts whilst having  people masquerading as them with almost no way of knowing this video or call is not that person?
+      
+Security is not just about whether a hacker can access your files or steal your credit card. 
+
+ 🛡️ Foundational security research — Places Nobody Thought to Look</h3>
+      <p>A research programme examining overlooked risks in the code, dependencies, protocols and trust channels beneath everyday software. It traces recurring failure patterns and their wider consequences, including where connected devices and firmware turn digital weaknesses into physical risks.</p>
+      <p>The work connects investigation with audit priorities, practical mitigation, coordinated disclosure and the maintainer support needed to make security improvements last on supply-chain bait and practical detection (complimented by the An0matr1X platform). </p>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Access, livelihoods and local knowledge</th>
+  </tr>
+  <tr>
+    <td width="100%">
+    
 
 ## 💡 More About Me
 
